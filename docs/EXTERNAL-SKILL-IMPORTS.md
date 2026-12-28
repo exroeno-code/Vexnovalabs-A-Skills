@@ -108,3 +108,15 @@ Upstream: https://github.com/h4ckf0r0day/obscura. One VEXNOVA-authored integrati
 - **Not included:** upstream skill files, payload references, commands, agent personas, scripts, tools, MCP/Burp configuration, or runtime. No upstream text or code is redistributed.
 - **Safety boundary:** the companion guide requires explicit written authorization and exact scope before active testing, prioritizes non-destructive checks, and prohibits evasion, credential attacks, data extraction, persistence, network pivoting, and testing out-of-scope third parties.
 - **Status:** documentation-only reference. No runtime installation or target testing is claimed. The upstream repository was reviewed selectively, not exhaustively.
+
+
+### Corey Haines Marketing Skills — December 2026
+
+- **Source:** https://github.com/coreyhaines31/marketingskills
+- **Reviewed revision:** `52e78c716af775e50b80f72025413872aa0b09b5`.
+- **License:** MIT; the upstream license is preserved at [marketing-and-growth/external/marketingskills/LICENSE](../marketing-and-growth/external/marketingskills/LICENSE).
+- **Imported entries:** 53 upstream `SKILL.md` files under `marketing-and-growth/external/marketingskills/`; the upstream `VERSIONS.md` is also preserved.
+- **Not included:** the 426 other files found under the upstream `skills/` tree at review time (references, assets, scripts, templates, and evaluation fixtures), plugin manifests, CLI tools, MCP integrations, tests, partner registry, installer, and runtime.
+- **Limitations:** some skill entrypoints reference omitted relative resources and are adaptation-required. Use the pinned upstream revision or a complete official upstream installation when those resources are needed. Existing VEXNOVA marketing skills were not overwritten.
+- **Operational caution:** review before any campaign publication, paid-ad spend, email/SMS outreach, account change, or other live marketing action; require human approval for external side effects.
+- **Status:** skill-file import only; no runtime installation or marketing account connection is claimed.

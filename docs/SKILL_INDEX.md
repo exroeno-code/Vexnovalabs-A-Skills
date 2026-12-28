@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**299 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 50 curated external/reference entries, and 1 VEXNOVA workspace routing skill.
+**352 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 50 curated external/reference entries, 53 Corey Haines Marketing Skills entries, and 1 VEXNOVA workspace routing skill.
 
 ## Claude skill archive
 
@@ -263,6 +263,62 @@ These 43 original workflow packages extend the archive's coverage. They are port
 ## External skill imports
 
 These entries either preserve upstream skill content and license files or provide a VEXNOVA-authored reference guide when redistribution terms are unavailable. Supporting runtime code, reference datasets, and dependencies may not be included; consult [external import notes](EXTERNAL-SKILL-IMPORTS.md) before activation.
+
+### Marketing and Growth — Corey Haines Marketing Skills (MIT)
+
+- [`ab-testing`](../marketing-and-growth/external/marketingskills/ab-testing/SKILL.md)
+- [`ad-creative`](../marketing-and-growth/external/marketingskills/ad-creative/SKILL.md)
+- [`ads`](../marketing-and-growth/external/marketingskills/ads/SKILL.md)
+- [`ai-seo`](../marketing-and-growth/external/marketingskills/ai-seo/SKILL.md)
+- [`analytics`](../marketing-and-growth/external/marketingskills/analytics/SKILL.md)
+- [`aso`](../marketing-and-growth/external/marketingskills/aso/SKILL.md)
+- [`attribution`](../marketing-and-growth/external/marketingskills/attribution/SKILL.md)
+- [`churn-prevention`](../marketing-and-growth/external/marketingskills/churn-prevention/SKILL.md)
+- [`co-marketing`](../marketing-and-growth/external/marketingskills/co-marketing/SKILL.md)
+- [`cold-email`](../marketing-and-growth/external/marketingskills/cold-email/SKILL.md)
+- [`community-marketing`](../marketing-and-growth/external/marketingskills/community-marketing/SKILL.md)
+- [`competitor-profiling`](../marketing-and-growth/external/marketingskills/competitor-profiling/SKILL.md)
+- [`competitors`](../marketing-and-growth/external/marketingskills/competitors/SKILL.md)
+- [`content-strategy`](../marketing-and-growth/external/marketingskills/content-strategy/SKILL.md)
+- [`conversion-tracking`](../marketing-and-growth/external/marketingskills/conversion-tracking/SKILL.md)
+- [`copy-editing`](../marketing-and-growth/external/marketingskills/copy-editing/SKILL.md)
+- [`copywriting`](../marketing-and-growth/external/marketingskills/copywriting/SKILL.md)
+- [`cro`](../marketing-and-growth/external/marketingskills/cro/SKILL.md)
+- [`customer-research`](../marketing-and-growth/external/marketingskills/customer-research/SKILL.md)
+- [`directory-submissions`](../marketing-and-growth/external/marketingskills/directory-submissions/SKILL.md)
+- [`emails`](../marketing-and-growth/external/marketingskills/emails/SKILL.md)
+- [`events`](../marketing-and-growth/external/marketingskills/events/SKILL.md)
+- [`free-tools`](../marketing-and-growth/external/marketingskills/free-tools/SKILL.md)
+- [`image`](../marketing-and-growth/external/marketingskills/image/SKILL.md)
+- [`influencer-marketing`](../marketing-and-growth/external/marketingskills/influencer-marketing/SKILL.md)
+- [`launch`](../marketing-and-growth/external/marketingskills/launch/SKILL.md)
+- [`lead-magnets`](../marketing-and-growth/external/marketingskills/lead-magnets/SKILL.md)
+- [`link-building`](../marketing-and-growth/external/marketingskills/link-building/SKILL.md)
+- [`marketing-council`](../marketing-and-growth/external/marketingskills/marketing-council/SKILL.md)
+- [`marketing-ideas`](../marketing-and-growth/external/marketingskills/marketing-ideas/SKILL.md)
+- [`marketing-loops`](../marketing-and-growth/external/marketingskills/marketing-loops/SKILL.md)
+- [`marketing-plan`](../marketing-and-growth/external/marketingskills/marketing-plan/SKILL.md)
+- [`marketing-psychology`](../marketing-and-growth/external/marketingskills/marketing-psychology/SKILL.md)
+- [`offers`](../marketing-and-growth/external/marketingskills/offers/SKILL.md)
+- [`onboarding`](../marketing-and-growth/external/marketingskills/onboarding/SKILL.md)
+- [`paywalls`](../marketing-and-growth/external/marketingskills/paywalls/SKILL.md)
+- [`popups`](../marketing-and-growth/external/marketingskills/popups/SKILL.md)
+- [`pricing`](../marketing-and-growth/external/marketingskills/pricing/SKILL.md)
+- [`product-marketing`](../marketing-and-growth/external/marketingskills/product-marketing/SKILL.md)
+- [`programmatic-seo`](../marketing-and-growth/external/marketingskills/programmatic-seo/SKILL.md)
+- [`prospecting`](../marketing-and-growth/external/marketingskills/prospecting/SKILL.md)
+- [`public-relations`](../marketing-and-growth/external/marketingskills/public-relations/SKILL.md)
+- [`referrals`](../marketing-and-growth/external/marketingskills/referrals/SKILL.md)
+- [`reverse-engineer-marketing`](../marketing-and-growth/external/marketingskills/reverse-engineer-marketing/SKILL.md)
+- [`revops`](../marketing-and-growth/external/marketingskills/revops/SKILL.md)
+- [`sales-enablement`](../marketing-and-growth/external/marketingskills/sales-enablement/SKILL.md)
+- [`schema`](../marketing-and-growth/external/marketingskills/schema/SKILL.md)
+- [`seo-audit`](../marketing-and-growth/external/marketingskills/seo-audit/SKILL.md)
+- [`signup`](../marketing-and-growth/external/marketingskills/signup/SKILL.md)
+- [`site-architecture`](../marketing-and-growth/external/marketingskills/site-architecture/SKILL.md)
+- [`sms`](../marketing-and-growth/external/marketingskills/sms/SKILL.md)
+- [`social`](../marketing-and-growth/external/marketingskills/social/SKILL.md)
+- [`video`](../marketing-and-growth/external/marketingskills/video/SKILL.md)
 
 ### AI Security — Agent Pentest Skills (VEXNOVA-authored reference)
 
