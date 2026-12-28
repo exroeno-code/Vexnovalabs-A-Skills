@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**297 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
+**298 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, and 48 newly curated external skills.
 
 ## Claude skill archive
 
@@ -424,3 +424,8 @@ The following 48 entries are selected imports from the sources documented in [Ex
 ### VEXNOVA workspace routing
 
 - [`vexnova-skill-routing-and-verification`](../ai-agent-engineering/vexnova-skill-routing-and-verification/SKILL.md)
+
+
+### AI Agent Engineering — Obscura
+
+- [`obscura-browser-automation`](../ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md) — Use Obscura for authorized headless browsing, extraction, and agent integrations; includes security and network-isolation guidance.
