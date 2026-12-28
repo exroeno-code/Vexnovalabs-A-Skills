@@ -1,5 +1,8 @@
 ## 2026-12-28
 
+- Added a VEXNOVA-authored, authorization-gated web application security assessment guide referencing frendysanusi/agent-pentest-skills. No upstream files or payloads are redistributed because the reviewed upstream revision declares no license.
+- Recorded upstream provenance, licensing status, review scope, and safety boundaries; updated the skill index, README, and archive count to 299.
+
 - Added a VEXNOVA-authored Obscura browser-automation integration skill with upstream provenance and Apache-2.0 license preservation. The import is documentation-only; no upstream runtime or binaries are bundled.
 - Updated the skill index, external import notes, and archive counts.
 
