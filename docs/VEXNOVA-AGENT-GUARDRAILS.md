@@ -1,7 +1,7 @@
 # VEXNOVA LABS — Multi-Agent Guardrails & Skill Routing
 
 **Applies to:** AI & intelligent systems, trading/fintech research and software, and software/systems engineering.  
-**Canonical repository:** https://github.com/exroeno-code/AI-skills-vexnovalabs (branch: main)
+**Canonical repository:** https://github.com/exroeno-code/Vexnovalabs-A-Skills (branch: main)
 
 ## Mandatory pre-task gate
 

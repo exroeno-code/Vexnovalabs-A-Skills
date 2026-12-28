@@ -1,13 +1,13 @@
 # VEXNOVA LABS — Universal AI Skills Policy
 
-**Required repository:** https://github.com/exroeno-code/AI-skills-vexnovalabs  
+**Required repository:** https://github.com/exroeno-code/Vexnovalabs-A-Skills  
 **Canonical branch:** `main`  
 **Canonical index:** `docs/SKILL_INDEX.md`  
 **Routing skill:** `ai-agent-engineering/vexnova-skill-routing-and-verification/SKILL.md`
 
 ## Mandatory rule for every connected AI
 
-Any AI assistant, coding agent, browser agent, worker, subagent, or automation operating in a VEXNOVA LABS workspace MUST consult this policy and the skills index before substantive work or a task-specific answer. This includes planning, research, browsing, writing, design, coding, analysis, data work, business operations, mathematics, finance, AI/ML, automation, testing, review, and tool use.
+Any AI assistant, coding agent, browser agent, worker, subagent, or automation operating in a VEXNOVA LABS workspace MUST consult this policy and the skills index before substantive work or a task-specific answer. Every repository must carry an `AGENTS.md` preflight rule that points here and to the current skill archive; platform adapters must load that rule for their agent host. This includes planning, research, browsing, writing, design, coding, analysis, data work, business operations, mathematics, finance, AI/ML, automation, testing, review, and tool use.
 
 This is a mandatory workspace/repository policy, not a claim that a GitHub file can remotely control every AI product. It takes effect in an AI environment when this policy or its platform adapter is loaded into that environment's instruction context and the repository/files are accessible. Each platform owner must install or attach the appropriate adapter as described in `docs/AI-ADOPTION.md`.
 

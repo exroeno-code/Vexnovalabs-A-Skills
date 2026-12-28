@@ -2,7 +2,7 @@
 
 **Purpose:** Make the VEXNOVA LABS skills archive the required working knowledge base for Manus in every VEXNOVA workspace/task where these instructions are loaded.
 
-**Required repository:** https://github.com/exroeno-code/AI-skills-vexnovalabs  
+**Required repository:** https://github.com/exroeno-code/Vexnovalabs-A-Skills  
 **Branch:** `main`  
 **Skill index:** `docs/SKILL_INDEX.md`  
 **Universal policy:** `docs/AI-SKILLS-POLICY.md`

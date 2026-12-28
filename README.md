@@ -81,7 +81,7 @@ The archive is organized by category, with each skill kept in its own folder. Th
 
 The repository includes instruction files and guidance for AI-assisted workflows. For Manus, start with [MANUS.md](MANUS.md). The shared policy and adoption notes are available here:
 
-- [AI Skills Policy](docs/AI-SKILLS-POLICY.md)
+- [AI Skills Policy](docs/AI-SKILLS-POLICY.md) · [Universal Agent Rule](docs/UNIVERSAL-AGENT-RULE.md)
 - [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md)
 - [AI Adoption Guide](docs/AI-ADOPTION.md)
 - [Complete Skill Index](docs/SKILL_INDEX.md) · [Routing Evaluation](docs/ROUTING-EVALUATION.md)
