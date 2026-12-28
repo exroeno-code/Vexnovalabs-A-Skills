@@ -1,3 +1,8 @@
+## 2026-12-28
+
+- Added a VEXNOVA-authored Obscura browser-automation integration skill with upstream provenance and Apache-2.0 license preservation. The import is documentation-only; no upstream runtime or binaries are bundled.
+- Updated the skill index, external import notes, and archive counts.
+
 ## 2026-12-21
 
 - Added 13 MIT-licensed Instagram content skills from [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill), including local caption, hook, humanization, timing, and swipe-file utilities.
