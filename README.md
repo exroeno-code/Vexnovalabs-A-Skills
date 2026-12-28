@@ -59,13 +59,14 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 | VEXNOVA-authored skill packages | **43** |
 | Earlier external skill entries | **25** |
 | Additional external skill entries (previous batch) | **29** |
-| New curated external skill entries | **49** |
+| Instagram Agent Skill entries | **13** |
+| New curated external/reference entries | **50** |
 | VEXNOVA workspace routing skill | **1** |
-| **Total skill packages and entries** | **298** |
+| **Total skill packages and entries** | **299** |
 
-The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream skill entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are preserved with source notes and licenses. This update adds 48 curated entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic, one VEXNOVA-authored Obscura browser integration guide, plus 13 Instagram content skills from the Instagram Agent Skill collection. The complete upstream collections are not mirrored; some require external runtimes or supporting files. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
+The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are recorded with their provenance and license details. The archive also includes 13 Instagram Agent Skill entries. The latest curated batch includes 48 selected entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic, plus VEXNOVA-authored reference guides for Obscura browser automation and authorized web application security assessment. The Agent Pentest Skills upstream repository does not declare a license in the reviewed revision, so no upstream files, payloads, or runtime are redistributed; its companion guide is independently authored and limited to authorized, non-destructive assessment. Complete upstream runtimes and supporting files are not mirrored. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
 
-**Current repository check:** `298` `SKILL.md` packages are recorded after the Obscura browser integration addition. Re-run the repository validator after future archive changes.
+**Current repository check:** `299` `SKILL.md` packages are recorded after the Agent Pentest Skills reference integration addition. Re-run the repository validator after future archive changes.
 
 ## Start here
 
