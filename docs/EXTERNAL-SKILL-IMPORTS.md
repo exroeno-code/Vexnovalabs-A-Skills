@@ -97,3 +97,14 @@ These additions are curated copies of instruction files, not complete mirrors of
 ### Obscura — browser automation integration
 
 Upstream: https://github.com/h4ckf0r0day/obscura. One VEXNOVA-authored integration guide is included at `ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md`. The upstream Apache-2.0 license is preserved at the collection root. This is documentation-only: no upstream source code, binaries, MCP server, or dependencies are mirrored, and no runtime installation or test is claimed. The guide documents authorized browsing and extraction, CDP/MCP integration considerations, network isolation, prompt-injection handling, and a prohibition on using stealth features to evade access controls or bot defenses.
+
+
+### Agent Pentest Skills — authorized web application security reference
+
+- **Source:** https://github.com/frendysanusi/agent-pentest-skills
+- **Reviewed revision:** `fb9aaaa0c7316fdbb5b2635f70b38edb742e6324` (2026-11-27).
+- **License status:** GitHub repository metadata reported no declared license (`license: null`), and no root `LICENSE` file was present in the reviewed tree.
+- **Included:** one independently authored VEXNOVA guide at `ai-security/external/agent-pentest-skills/authorized-web-app-pentest/SKILL.md`.
+- **Not included:** upstream skill files, payload references, commands, agent personas, scripts, tools, MCP/Burp configuration, or runtime. No upstream text or code is redistributed.
+- **Safety boundary:** the companion guide requires explicit written authorization and exact scope before active testing, prioritizes non-destructive checks, and prohibits evasion, credential attacks, data extraction, persistence, network pivoting, and testing out-of-scope third parties.
+- **Status:** documentation-only reference. No runtime installation or target testing is claimed. The upstream repository was reviewed selectively, not exhaustively.
