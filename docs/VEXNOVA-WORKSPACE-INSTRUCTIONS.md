@@ -5,10 +5,10 @@
 ## 1. Workspace identity and repository
 
 - Project: **VEXNOVA LABS**.
-- Skills repository: https://github.com/exroeno-code/AI-skills-vexnovalabs
+- Skills repository: https://github.com/exroeno-code/Vexnovalabs-A-Skills
 - Canonical branch: `main`.
 - The imported skills archive is the default knowledge source for substantive work in this workspace.
-- The archive contains 284 indexed skill packages/entries at the time of this document's source review. Verify the live index before repeating counts.
+- The archive contains 352 indexed skill packages/entries at the time of this document's source review. Verify the live index before repeating counts.
 
 
 ## Three-pillar routing and resource checks

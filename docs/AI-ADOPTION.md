@@ -1,6 +1,6 @@
 # Make VEXNOVA skills mandatory across AI platforms
 
-**Required repository:** https://github.com/exroeno-code/AI-skills-vexnovalabs
+**Required repository:** https://github.com/exroeno-code/Vexnovalabs-A-Skills
 
 VEXNOVA LABS maintains a shared skills archive and a universal policy for AI assistants and agents working in VEXNOVA projects.
 
@@ -21,7 +21,7 @@ A repository cannot remotely force every AI product, account, model, or conversa
 
 Manus supports importing a Skill from the Skills tab using **+ Add → Upload a skill** (a `.skill` file, `.zip` archive, or folder), or **+ Add → Import from GitHub** for a public GitHub repository containing a root-level `SKILL.md`. After importing, add chosen skills to the VEXNOVA project using its **Skills → + Add** project library flow.
 
-The VEXNOVA archive is a monorepo: its 284 skill packages each live in their own category folder, and the repository root does not contain one root-level `SKILL.md`. Do not expect importing the repository root to install all 284 skills as one. Use individually reviewed skill folders/packages or a curated set of per-skill uploads. Preserve referenced scripts, templates and references, and inspect dependencies and licenses before activation. A single ZIP containing many unrelated `SKILL.md` files should not be assumed to install them as separate skills.
+The VEXNOVA archive is a monorepo: its 352 skill packages each live in their own category folder, and the repository root does not contain one root-level `SKILL.md`. Do not expect importing the repository root to install all 352 skills as one. Use individually reviewed skill folders/packages or a curated set of per-skill uploads. Preserve referenced scripts, templates and references, and inspect dependencies and licenses before activation. A single ZIP containing many unrelated `SKILL.md` files should not be assumed to install them as separate skills.
 
 Official Manus guide: [How to Share and Use Skills in Manus](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus).
 
@@ -44,7 +44,7 @@ Official Manus guide: [How to Share and Use Skills in Manus](https://help.manus.
 
 Copy the complete [AI Platform Custom Instructions](AI-PLATFORM-CUSTOM-INSTRUCTIONS.md) into the persistent instruction field of any AI platform that does not automatically load the relevant adapter. At minimum, the instruction must require reading the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` first, before any substantive work. The universal instruction is:
 
-> **Mandatory VEXNOVA skills-first rule:** Before every substantive task or task-specific answer in this workspace, consult https://github.com/exroeno-code/AI-skills-vexnovalabs. Read the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` first, then read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`; search the complete index; select all directly relevant specialist and supporting skills; read each selected `SKILL.md` completely; inspect necessary references; apply the workflows; and verify the result. Pass this requirement to all delegated AI agents. Briefly state selected skills before work and report skills actually used, checks performed, and limitations at completion. If repository access fails, disclose it and request access/files. Never fabricate skill consultation. Higher-priority platform instructions, safety requirements, law, privacy, and user constraints always take precedence.
+> **Mandatory VEXNOVA skills-first rule:** Before every substantive task or task-specific answer in this workspace, consult https://github.com/exroeno-code/Vexnovalabs-A-Skills. Read the complete `docs/VEXNOVA-WORKSPACE-INSTRUCTIONS.md` first, then read `docs/AI-SKILLS-POLICY.md` and `docs/SKILL_INDEX.md`; search the complete index; select all directly relevant specialist and supporting skills; read each selected `SKILL.md` completely; inspect necessary references; apply the workflows; and verify the result. Pass this requirement to all delegated AI agents. Briefly state selected skills before work and report skills actually used, checks performed, and limitations at completion. If repository access fails, disclose it and request access/files. Never fabricate skill consultation. Higher-priority platform instructions, safety requirements, law, privacy, and user constraints always take precedence.
 
 ## Platform risk register
 
@@ -52,7 +52,7 @@ See [AI Platform Limitations](AI-PLATFORM-LIMITATIONS.md) for documented risk ar
 
 ## What this does not do
 
-- It does not install 284 skills into every AI product.
+- It does not install 352 skills into every AI product.
 - It does not grant repository access automatically.
 - It does not modify personal account settings or instructions.
 - It does not override system/developer instructions or safety controls.

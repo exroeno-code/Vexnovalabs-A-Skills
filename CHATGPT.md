@@ -23,3 +23,8 @@ Classify substantive work across **AI & intelligent systems**, **trading & finte
 ## Additional mandatory guardrails
 
 Before substantive VEXNOVA work, also read the complete `docs/VEXNOVA-AGENT-GUARDRAILS.md` and apply its platform-specific and production-readiness checks.
+
+
+## Universal repository rule
+
+Before substantive work in any VEXNOVA repository, read that repository's root `AGENTS.md` and follow the mandatory preflight in [the Universal Agent Rule](https://github.com/exroeno-code/Vexnovalabs-A-Skills/blob/main/docs/UNIVERSAL-AGENT-RULE.md). The selected VEXNOVA skill bodies must be read completely and applied before work begins. Pass the rule to all delegated agents. If the skills archive cannot be accessed, disclose the blocker and do not proceed with substantive work.
