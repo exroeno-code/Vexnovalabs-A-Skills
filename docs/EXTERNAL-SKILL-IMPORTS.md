@@ -6,6 +6,7 @@ This document records upstream provenance for the external packages added to thi
 
 | Collection | Imported skill entries | Upstream license | Source |
 |---|---:|---|---|
+| Obscura integration guide | 1 | Apache-2.0 | https://github.com/h4ckf0r0day/obscura |
 | UI UX Pro Max | 7 | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
 | Cangjie Skill | 1 | MIT | https://github.com/kangarooking/cangjie-skill |
 | 100x Engineer | 15 | MIT | https://github.com/DeadInternetStudios/100x-engineer-skill |
@@ -91,3 +92,8 @@ These additions are curated copies of instruction files, not complete mirrors of
 - **Included support:** five dependency-free local Python utilities, JSON data files, and the voice template.
 - **Excluded support:** upstream installer and Claude plugin metadata. The archive copy is reference-only and does not install or activate the package.
 - **Safety/limits:** the upstream documentation says the skills do not publish to Instagram, do not request passwords, and require user approval before posting. Browser automation, platform terms, account permissions, and current Instagram limits still require independent review.
+
+
+### Obscura — browser automation integration
+
+Upstream: https://github.com/h4ckf0r0day/obscura. One VEXNOVA-authored integration guide is included at `ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md`. The upstream Apache-2.0 license is preserved at the collection root. This is documentation-only: no upstream source code, binaries, MCP server, or dependencies are mirrored, and no runtime installation or test is claimed. The guide documents authorized browsing and extraction, CDP/MCP integration considerations, network isolation, prompt-injection handling, and a prohibition on using stealth features to evade access controls or bot defenses.
