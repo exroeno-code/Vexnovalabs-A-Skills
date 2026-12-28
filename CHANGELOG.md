@@ -1,5 +1,8 @@
 ## 2026-12-28
 
+- Added 53 MIT-licensed marketing skill entrypoints from Corey Haines's `marketingskills` collection, preserving the upstream license and version reference. Supporting references, assets, scripts, integrations, and runtime remain upstream; the limitations are recorded in the source note.
+- Updated the marketing skill index, external import notes, README, and archive count to 352.
+
 - Added a VEXNOVA-authored, authorization-gated web application security assessment guide referencing frendysanusi/agent-pentest-skills. No upstream files or payloads are redistributed because the reviewed upstream revision declares no license.
 - Recorded upstream provenance, licensing status, review scope, and safety boundaries; updated the skill index, README, and archive count to 299.
 
