@@ -120,3 +120,14 @@ Upstream: https://github.com/h4ckf0r0day/obscura. One VEXNOVA-authored integrati
 - **Limitations:** some skill entrypoints reference omitted relative resources and are adaptation-required. Use the pinned upstream revision or a complete official upstream installation when those resources are needed. Existing VEXNOVA marketing skills were not overwritten.
 - **Operational caution:** review before any campaign publication, paid-ad spend, email/SMS outreach, account change, or other live marketing action; require human approval for external side effects.
 - **Status:** skill-file import only; no runtime installation or marketing account connection is claimed.
+
+
+### Decepticon — December 30, 2026
+
+- **Source:** https://github.com/BitterSecurity/Decepticon
+- **Reviewed revision:** `4a2fe170dc0569b2229fe95cee30b06531297c57` on `main`.
+- **License:** Apache-2.0; the full upstream license is preserved at `ai-security/external/decepticon/LICENSE`.
+- **Included:** the original Decepticon agent skill, MCP tool reference, CLI examples, external-agent integration guide, and upstream security policy under `ai-security/external/decepticon/upstream/`. A separate VEXNOVA-authored `SKILL.md` wrapper enforces stricter authorization and human-approval gates.
+- **Not included:** CLI binaries, source runtime, Docker files/images, agent backend, Blue Cell services, credentials, or dependencies. The platform is not installed or activated by this archive.
+- **Safety boundary:** Decepticon is an offensive-security platform for authorized red-team work only. Active use requires written authorization, exact allowlisted assets, exclusions, rules of engagement, verified isolation, and explicit human approval before each engagement. The integration prohibits out-of-scope testing, credential attacks, phishing, exfiltration, persistence, network pivoting, denial-of-service, and destructive tests.
+- **Status:** documentation-only; no Decepticon runtime was installed, no MCP endpoint was registered, no Docker services were started, and no targets were tested. The review was limited to the skill and integration documentation, license, and security policy; it is not a full runtime or source-code audit.

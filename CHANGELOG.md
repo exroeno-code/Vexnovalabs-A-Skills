@@ -1,3 +1,9 @@
+## 2026-12-30
+
+- Added the Decepticon agent integration under `ai-security/external/decepticon/`, preserving the upstream skill, MCP reference, CLI examples, external-agent guide, security policy, and Apache-2.0 license at a pinned source revision.
+- Added a VEXNOVA-governed `SKILL.md` wrapper with written-authorization, exact-scope, runtime-isolation, and per-engagement human-approval gates. The Decepticon runtime is not installed or activated.
+- Updated the README, skill index, external import notes, and archive count to 353.
+
 ## 2026-12-28
 
 - Added 53 MIT-licensed marketing skill entrypoints from Corey Haines's `marketingskills` collection, preserving the upstream license and version reference. Supporting references, assets, scripts, integrations, and runtime remain upstream; the limitations are recorded in the source note.
