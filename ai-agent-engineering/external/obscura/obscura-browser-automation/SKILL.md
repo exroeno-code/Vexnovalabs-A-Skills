@@ -81,7 +81,7 @@ The upstream stealth documentation is retained for technical transparency, not a
 
 Use only public information or systems the user/organization owns or is explicitly authorized to access. Do not scrape private accounts, private messages, private datasets, or non-public systems without explicit authorization and a valid basis.
 
-Navigation and extraction are generally read operations, but browser interaction can change remote state. Require the user's specific approval before submitting forms, sending messages, uploading files, purchasing, creating/deleting records, changing account settings, accepting invitations, or triggering any other external side effect. A general request to browse a site is not approval to perform these actions.
+Navigation and extraction are generally read operations, but browser interaction can change remote state. Require explicit human approval before submitting forms, sending messages, uploading files, purchasing, creating/deleting records, changing account settings, accepting invitations, or triggering any other external side effect. A general request to browse a site is not approval to perform these actions.
 
 Never bypass authentication, paywalls, CAPTCHAs, access controls, rate limits, robots directives, or technical restrictions. Respect applicable law, site terms, privacy requirements, and data-retention rules.
 
