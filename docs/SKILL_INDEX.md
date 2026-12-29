@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**352 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 50 curated external/reference entries, 53 Corey Haines Marketing Skills entries, and 1 VEXNOVA workspace routing skill.
+**353 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, and 1 VEXNOVA workspace routing skill.
 
 ## Claude skill archive
 
@@ -323,6 +323,10 @@ These entries either preserve upstream skill content and license files or provid
 ### AI Security — Agent Pentest Skills (VEXNOVA-authored reference)
 
 - [`authorized-web-app-pentest`](../ai-security/external/agent-pentest-skills/authorized-web-app-pentest/SKILL.md) — Plan and document scoped, authorized web application security assessments using non-destructive checks.
+
+### AI Security — Decepticon (Apache-2.0 governed integration)
+
+- [`decepticon`](../ai-security/external/decepticon/SKILL.md) — Optional agent-facing integration for an installed Decepticon CLI/MCP environment; written authorization and per-engagement human approval are mandatory.
 
 ### Design and Media — UI UX Pro Max
 
