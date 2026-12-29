@@ -492,4 +492,4 @@ The following 48 entries are selected imports from the sources documented in [Ex
 
 ### AI Agent Engineering — Obscura
 
-- [`obscura-browser-automation`](../ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md) — Use Obscura for authorized headless browsing, extraction, and agent integrations; includes security and network-isolation guidance.
+- [`obscura-browser-automation`](../ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md) — Governed Obscura browser automation for agents, with the pinned upstream 24-document manual, security policy, MCP, Playwright, and Puppeteer guides.
