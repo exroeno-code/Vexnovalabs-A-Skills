@@ -1,5 +1,6 @@
 ## 2026-12-30
 
+- Expanded the existing Obscura agent integration with the upstream README, security policy, and all 24 official Markdown documentation files pinned to commit `d7f03a4f6effda4907c6ea2464120dc30bff32c5`. Updated the VEXNOVA wrapper with V8 isolation, loopback CDP/MCP, private-network, plaintext-cookie, non-stealth, and human-approval guardrails. Runtime installation and target testing remain out of scope.
 - Added the Decepticon agent integration under `ai-security/external/decepticon/`, preserving the upstream skill, MCP reference, CLI examples, external-agent guide, security policy, and Apache-2.0 license at a pinned source revision.
 - Added a VEXNOVA-governed `SKILL.md` wrapper with written-authorization, exact-scope, runtime-isolation, and per-engagement human-approval gates. The Decepticon runtime is not installed or activated.
 - Updated the README, skill index, external import notes, and archive count to 353.
