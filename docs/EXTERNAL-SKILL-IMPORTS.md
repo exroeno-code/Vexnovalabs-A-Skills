@@ -96,7 +96,13 @@ These additions are curated copies of instruction files, not complete mirrors of
 
 ### Obscura — browser automation integration
 
-Upstream: https://github.com/h4ckf0r0day/obscura. One VEXNOVA-authored integration guide is included at `ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md`. The upstream Apache-2.0 license is preserved at the collection root. This is documentation-only: no upstream source code, binaries, MCP server, or dependencies are mirrored, and no runtime installation or test is claimed. The guide documents authorized browsing and extraction, CDP/MCP integration considerations, network isolation, prompt-injection handling, and a prohibition on using stealth features to evade access controls or bot defenses.
+- **Source:** https://github.com/h4ckf0r0day/obscura
+- **Reviewed revision:** `d7f03a4f6effda4907c6ea2464120dc30bff32c5` on `main` (2026-12-28).
+- **License:** Apache-2.0; the upstream license is preserved at `ai-agent-engineering/external/obscura/LICENSE`.
+- **Included:** one VEXNOVA-authored governed skill at `ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md`, the upstream README and security policy, and all 24 Markdown files from the upstream `docs/` directory under `ai-agent-engineering/external/obscura/upstream/`.
+- **Not included:** Rust source/crates, Cargo manifests and lockfiles, tests, binaries, Docker images, compiled artifacts, MCP runtime, or third-party dependencies. README image assets remain linked to their upstream source.
+- **Safety notes:** the upstream policy explains that page JavaScript executes in-process through V8; OS/container/VM isolation and restricted egress remain necessary for untrusted pages. CDP/MCP are privileged browser-control interfaces. Persisted cookies are plaintext session credentials. The VEXNOVA wrapper requires loopback/private endpoints by default, protected isolated profiles, default private-network blocking, non-stealth operation, and human approval for remote side effects.
+- **Status:** documentation and agent-guidance import only. Obscura was not installed, no CDP/MCP service was started, and no target website was tested. This was not a complete Rust source, dependency, binary, or runtime security audit.
 
 
 ### Agent Pentest Skills — authorized web application security reference
