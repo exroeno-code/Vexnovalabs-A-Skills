@@ -137,3 +137,15 @@ These additions are curated copies of instruction files, not complete mirrors of
 - **Not included:** CLI binaries, source runtime, Docker files/images, agent backend, Blue Cell services, credentials, or dependencies. The platform is not installed or activated by this archive.
 - **Safety boundary:** Decepticon is an offensive-security platform for authorized red-team work only. Active use requires written authorization, exact allowlisted assets, exclusions, rules of engagement, verified isolation, and explicit human approval before each engagement. The integration prohibits out-of-scope testing, credential attacks, phishing, exfiltration, persistence, network pivoting, denial-of-service, and destructive tests.
 - **Status:** documentation-only; no Decepticon runtime was installed, no MCP endpoint was registered, no Docker services were started, and no targets were tested. The review was limited to the skill and integration documentation, license, and security policy; it is not a full runtime or source-code audit.
+
+
+### Blender Skills Pack — December 30, 2026
+
+- **Source:** https://github.com/arjun988/blender-skills
+- **Reviewed revision:** `7867ac6d76b274f6b7fce65d53d996e4aed3ef2c` on `main` (2026-12-29).
+- **Upstream release metadata:** `2.2.0`; 95 skills and 176 references.
+- **License:** MIT; the original upstream license is preserved at `design-and-media/external/blender-skills/LICENSE`.
+- **Imported:** all 95 upstream `SKILL.md` packages and 176 Markdown references (271 files); upstream documentation, plugin manifests, Blender MCP configurations, Node.js installer CLI, package/lite-pack metadata, Python validator, release packer, and the Next.js skill catalogue source and dependencies. The Blender logo and site banner assets are preserved. The entire vendor snapshot and VEXNOVA router are under `design-and-media/external/blender-skills/` and `design-and-media/blender-production/` respectively.
+- **Not included:** the duplicate `.cursor/skills/` mirror (the original `.claude/skills/` tree is retained), upstream `.github/` issue templates/workflows (they would not be active at this nested path), and upstream Git history.
+- **Security and operation:** BlenderMCP is a separate dependency. Its `execute_blender_code` tool runs arbitrary Python inside the live Blender process and is not a sandbox. Keep MCP local, inspect code, save work, protect credentials, and require approval for paid Meshy API use or destructive/external actions. The installer and site dependencies were not executed or installed.
+- **Status:** source and documentation import only. Blender, BlenderMCP, Node/Python dependencies, and the website were not installed, connected, executed, built, or deployed. No Blender scenes or MCP operations were tested. This was not a complete third-party dependency/runtime security audit.
