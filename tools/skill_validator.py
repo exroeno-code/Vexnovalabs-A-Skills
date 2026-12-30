@@ -15,11 +15,22 @@ README_TOTAL_RE = re.compile(
 
 
 def discover(root):
-    return sorted(
-        p.relative_to(root).as_posix()
-        for p in root.rglob("SKILL.md")
-        if not any(part in EXCLUDED for part in p.relative_to(root).parts)
-    )
+    discovered = []
+    for path in root.rglob("SKILL.md"):
+        relative = path.relative_to(root)
+        parts = relative.parts
+        if any(part in EXCLUDED for part in parts):
+            continue
+        # Cursor skill directories in vendor packages are compatibility
+        # mirrors of their canonical source skills, not separate packages.
+        if ".cursor" in parts and "skills" in parts:
+            continue
+        # Example SKILL.md files in templates and verbatim upstream source
+        # snapshots are resources, not independently indexed VEXNOVA skills.
+        if "templates" in parts or "upstream" in parts:
+            continue
+        discovered.append(relative.as_posix())
+    return sorted(discovered)
 
 
 def main():
