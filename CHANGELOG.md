@@ -22,6 +22,13 @@
 - Added provenance and runtime limitations to `marketing-and-growth/external/instagram-agent-skill/SOURCE.md` and `docs/EXTERNAL-SKILL-IMPORTS.md`.
 - Updated `README.md` and `docs/SKILL_INDEX.md` for the new collection.
 
+## 2026-12-30
+
+- Added the pinned `arjun988/blender-skills` 2.2.0 collection under `design-and-media/external/blender-skills/`: all 95 skills, 176 supporting references, source documentation, plugin and MCP metadata, Node.js installer, validation/release utilities, package manifests, and the Next.js catalogue site source/assets. Preserved the upstream MIT license and recorded the reviewed revision and exclusions.
+- Added the VEXNOVA-authored `design-and-media/blender-production/SKILL.md` router with Blender MCP arbitrary-code-execution, local endpoint, backup, secrets, and paid Meshy API approval guardrails.
+- Excluded the duplicate Cursor skill mirror and upstream CI workflows/issue templates; did not install Blender, BlenderMCP, dependencies, or deploy the site.
+- Updated the README, skill index, external import register, and indexed package count to 449.
+
 # Changelog
 
 All notable repository changes are documented here.
