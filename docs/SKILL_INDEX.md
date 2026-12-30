@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**453 skill packages and entries** are indexed: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 44 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, 95 upstream Blender Skills packages, 1 upstream Harness² skill, 1 upstream agent-browser skill, and 1 VEXNOVA workspace routing skill plus 3 VEXNOVA-governed integration adapters.
+**453 skills** are indexed: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 44 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, 95 upstream Blender Skills packages, 1 upstream Harness² skill, 1 upstream agent-browser skill, and 1 VEXNOVA workspace routing skill plus 3 VEXNOVA-governed integration adapters.
 
 ## Claude skill archive
 
