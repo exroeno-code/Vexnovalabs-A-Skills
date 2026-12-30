@@ -13,7 +13,7 @@ The imported material remains an upstream contribution. It is not presented as V
 
 ## Imported scope
 
-- All **95 upstream `SKILL.md` packages** and their **176 supporting Markdown reference files** from `.claude/skills/` (271 files).
+- All **95 upstream `SKILL.md` packages** and their **176 supporting Markdown reference files** from `.claude/skills/` (271 files), plus the exact 271-file `.cursor/skills/` mirror. The mirror is preserved for native Cursor compatibility and because the upstream validator checks parity between both directories.
 - The upstream README, quick start, skill guide, contributing guide, security policy, changelog, Claude project instructions, and local skill-development guide.
 - The Blender MCP setup guide and both client MCP configuration examples (`.mcp.json` and `.cursor/mcp.json`).
 - The original Claude plugin manifests.
@@ -23,7 +23,7 @@ The imported material remains an upstream contribution. It is not presented as V
 
 ## Deliberate exclusions
 
-- `.cursor/skills/` is not duplicated: it is a synchronized mirror of the 271-file `.claude/skills/` tree. The Cursor MCP configuration is retained.
+- Upstream `.cursor/skills/` is preserved as an exact mirror of `.claude/skills/`; both layouts are retained for compatibility.
 - Upstream `.github/` workflows and issue/PR templates are not copied into the parent VEXNOVA repository. At this nested path they would not run as repository workflows and could mislead maintainers.
 - Upstream Git history is not mirrored.
 
@@ -41,7 +41,7 @@ This is a source import, not an installation. Blender, BlenderMCP, `uv`, Node de
 
 ## Verification status
 
-The upstream metadata, source tree, key setup/security documents, package manifest, installer, validation script, and license were inspected. The source snapshot is pinned to the commit above.
+The upstream metadata, source tree, key setup/security documents, package manifest, installer, validation script, and license were inspected. All 271 upstream `.claude/skills/` file blob SHAs were verified against the pinned upstream tree; the Cursor mirror reuses those exact blobs. The source snapshot is pinned to the commit above.
 
 - **Blender installed or launched:** no.
 - **BlenderMCP installed/configured/started:** no.
