@@ -56,26 +56,32 @@ This archive reflects a builder's mindset: learn continuously, organize what wor
 |---|---:|
 | Claude-oriented skill packages | **121** |
 | EurekaClaw research skills | **17** |
-| VEXNOVA-authored skill packages | **43** |
+| VEXNOVA-authored skill packages | **46** |
 | Earlier external skill entries | **25** |
 | Additional external skill entries (previous batch) | **29** |
 | Instagram Agent Skill entries | **13** |
 | New curated external/reference entries | **51** |
 | Corey Haines Marketing Skills (MIT) | **53** |
+| Blender Skills Pack (MIT upstream) | **95** |
+| Harness² Harness Optimizer (MIT upstream) | **1** |
+| agent-browser discovery skill (Apache-2.0 upstream) | **1** |
 | VEXNOVA workspace routing skill | **1** |
-| **Total skill packages and entries** | **353** |
+| **Total skill packages and entries** | **453** |
 
-The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 43 portable workflows. A further 25 upstream entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are recorded with their provenance and license details. The archive also includes 13 Instagram Agent Skill entries and 53 MIT-licensed marketing skill entrypoints from Corey Haines's Marketing Skills project. The latest curated batch includes 48 selected entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic, plus VEXNOVA-authored reference guides for Obscura browser automation (with a pinned 24-document upstream manual), authorized web application security assessment, and the Decepticon agent integration. The upstream Marketing Skills reference files and other supporting resources are not mirrored; its skill entrypoints may need adaptation or the complete upstream installation. Complete upstream runtimes and supporting files are not mirrored. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
+The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 46 portable workflows and governed integration adapters. A further 25 upstream entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are recorded with their provenance and license details. The archive also includes 13 Instagram Agent Skill entries and 53 MIT-licensed marketing skill entrypoints from Corey Haines's Marketing Skills project. The latest curated batch includes 48 selected entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic, plus VEXNOVA-authored reference guides for Obscura browser automation (with a pinned 24-document upstream manual), authorized web application security assessment, and the Decepticon agent integration. The upstream Marketing Skills reference files and other supporting resources are not mirrored; its skill entrypoints may need adaptation or the complete upstream installation. Complete upstream runtimes and supporting files are not mirrored. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
 
-**Current repository check:** `353` `SKILL.md` packages are recorded after the Decepticon agent integration addition. Re-run the repository validator after future archive changes.
+**Current repository check:** `453` indexed `SKILL.md` packages and entries are recorded after the Blender Skills, Harness², and agent-browser integrations. The Blender Skills import includes 95 upstream packages plus its VEXNOVA router; Harness² and agent-browser each include one upstream skill plus one VEXNOVA-governed adapter. The Blender Cursor skill tree is a mirrored compatibility copy and is not counted as a second set of logical packages. Re-run the repository validator after future archive changes.
 
 ## Start here
 
 1. **Browse the [categorized skill index](docs/SKILL_INDEX.md)** to find a relevant skill.
-2. **Read the skill's SKILL.md completely** before applying it.
-3. **Inspect supporting resources** such as references, scripts, examples, and evaluation files.
-4. **Check licensing and dependencies** before adapting or redistributing a package.
-5. **Validate the result** in your own environment.
+2. **For Blender/3D work**, start with [blender-production](design-and-media/blender-production/SKILL.md) and review the [upstream package notes](design-and-media/external/blender-skills/SOURCE.md).
+3. **For agent harness experiments**, start with [harness2-agent-harness-optimization](ai-agent-engineering/harness2-optimization/SKILL.md); paid model runs require explicit budget and data-flow approval.
+4. **For browser automation**, read [agent-browser-governed-automation](ai-agent-engineering/agent-browser-operator/SKILL.md) and confirm that its CLI and browser runtime are actually installed.
+5. **Read the skill's SKILL.md completely** before applying it.
+6. **Inspect supporting resources** such as references, scripts, examples, and evaluation files.
+7. **Check licensing and dependencies** before adapting or redistributing a package.
+8. **Validate the result** in your own environment.
 
 ## Using the skills with AI agents
 

@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**353 skills** are archived: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 43 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, and 1 VEXNOVA workspace routing skill.
+**453 skills** are indexed: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 44 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, 95 upstream Blender Skills packages, 1 upstream Harness² skill, 1 upstream agent-browser skill, and 1 VEXNOVA workspace routing skill plus 3 VEXNOVA-governed integration adapters.
 
 ## Claude skill archive
 
@@ -493,3 +493,118 @@ The following 48 entries are selected imports from the sources documented in [Ex
 ### AI Agent Engineering — Obscura
 
 - [`obscura-browser-automation`](../ai-agent-engineering/external/obscura/obscura-browser-automation/SKILL.md) — Governed Obscura browser automation for agents, with the pinned upstream 24-document manual, security policy, MCP, Playwright, and Puppeteer guides.
+
+
+## Blender Skills Pack — 3D production (MIT)
+
+The VEXNOVA entry point is [`blender-production`](../design-and-media/blender-production/SKILL.md). For complex work, it routes through the upstream `blender-director` skill and then to the relevant specialist. All 95 source skills and 176 supporting references are preserved in [the pinned Blender Skills collection](../design-and-media/external/blender-skills/). See its [source and integration notes](../design-and-media/external/blender-skills/SOURCE.md) before activating the tools.
+
+### Imported Blender skills (95)
+
+- [`analog-found-footage-horror`](../design-and-media/external/blender-skills/.claude/skills/analog-found-footage-horror/SKILL.md)
+- [`animation`](../design-and-media/external/blender-skills/.claude/skills/animation/SKILL.md)
+- [`anime-style`](../design-and-media/external/blender-skills/.claude/skills/anime-style/SKILL.md)
+- [`apocalypse-worlds`](../design-and-media/external/blender-skills/.claude/skills/apocalypse-worlds/SKILL.md)
+- [`archviz`](../design-and-media/external/blender-skills/.claude/skills/archviz/SKILL.md)
+- [`asset-optimization`](../design-and-media/external/blender-skills/.claude/skills/asset-optimization/SKILL.md)
+- [`biome-worlds`](../design-and-media/external/blender-skills/.claude/skills/biome-worlds/SKILL.md)
+- [`blender-director`](../design-and-media/external/blender-skills/.claude/skills/blender-director/SKILL.md)
+- [`blender-modeler`](../design-and-media/external/blender-skills/.claude/skills/blender-modeler/SKILL.md)
+- [`body-horror-style`](../design-and-media/external/blender-skills/.claude/skills/body-horror-style/SKILL.md)
+- [`brutalist-mood`](../design-and-media/external/blender-skills/.claude/skills/brutalist-mood/SKILL.md)
+- [`camera-cinematography`](../design-and-media/external/blender-skills/.claude/skills/camera-cinematography/SKILL.md)
+- [`cartoon-style`](../design-and-media/external/blender-skills/.claude/skills/cartoon-style/SKILL.md)
+- [`character-archetypes`](../design-and-media/external/blender-skills/.claude/skills/character-archetypes/SKILL.md)
+- [`character-artist`](../design-and-media/external/blender-skills/.claude/skills/character-artist/SKILL.md)
+- [`chibi-style`](../design-and-media/external/blender-skills/.claude/skills/chibi-style/SKILL.md)
+- [`cloth-sim`](../design-and-media/external/blender-skills/.claude/skills/cloth-sim/SKILL.md)
+- [`collision-proxy`](../design-and-media/external/blender-skills/.claude/skills/collision-proxy/SKILL.md)
+- [`comic-book-style`](../design-and-media/external/blender-skills/.claude/skills/comic-book-style/SKILL.md)
+- [`compositing`](../design-and-media/external/blender-skills/.claude/skills/compositing/SKILL.md)
+- [`cosmic-eldritch-horror`](../design-and-media/external/blender-skills/.claude/skills/cosmic-eldritch-horror/SKILL.md)
+- [`cozy-wholesome-mood`](../design-and-media/external/blender-skills/.claude/skills/cozy-wholesome-mood/SKILL.md)
+- [`creature-artist`](../design-and-media/external/blender-skills/.claude/skills/creature-artist/SKILL.md)
+- [`dark-gritty-mood`](../design-and-media/external/blender-skills/.claude/skills/dark-gritty-mood/SKILL.md)
+- [`dream-surreal-mood`](../design-and-media/external/blender-skills/.claude/skills/dream-surreal-mood/SKILL.md)
+- [`dream-weirdcore-style`](../design-and-media/external/blender-skills/.claude/skills/dream-weirdcore-style/SKILL.md)
+- [`environment-artist`](../design-and-media/external/blender-skills/.claude/skills/environment-artist/SKILL.md)
+- [`export-pipeline`](../design-and-media/external/blender-skills/.claude/skills/export-pipeline/SKILL.md)
+- [`fantasy-worlds`](../design-and-media/external/blender-skills/.claude/skills/fantasy-worlds/SKILL.md)
+- [`folk-horror-style`](../design-and-media/external/blender-skills/.claude/skills/folk-horror-style/SKILL.md)
+- [`frutiger-aero-style`](../design-and-media/external/blender-skills/.claude/skills/frutiger-aero-style/SKILL.md)
+- [`genre-action-combat`](../design-and-media/external/blender-skills/.claude/skills/genre-action-combat/SKILL.md)
+- [`genre-card-party-idle`](../design-and-media/external/blender-skills/.claude/skills/genre-card-party-idle/SKILL.md)
+- [`genre-metroidvania-roguelike`](../design-and-media/external/blender-skills/.claude/skills/genre-metroidvania-roguelike/SKILL.md)
+- [`genre-narrative-vn`](../design-and-media/external/blender-skills/.claude/skills/genre-narrative-vn/SKILL.md)
+- [`genre-open-world-sandbox`](../design-and-media/external/blender-skills/.claude/skills/genre-open-world-sandbox/SKILL.md)
+- [`genre-puzzle-platformer`](../design-and-media/external/blender-skills/.claude/skills/genre-puzzle-platformer/SKILL.md)
+- [`genre-racing-sports`](../design-and-media/external/blender-skills/.claude/skills/genre-racing-sports/SKILL.md)
+- [`genre-rpg`](../design-and-media/external/blender-skills/.claude/skills/genre-rpg/SKILL.md)
+- [`genre-shooter`](../design-and-media/external/blender-skills/.claude/skills/genre-shooter/SKILL.md)
+- [`genre-soulslike`](../design-and-media/external/blender-skills/.claude/skills/genre-soulslike/SKILL.md)
+- [`genre-stealth`](../design-and-media/external/blender-skills/.claude/skills/genre-stealth/SKILL.md)
+- [`genre-strategy-sim`](../design-and-media/external/blender-skills/.claude/skills/genre-strategy-sim/SKILL.md)
+- [`genre-survival`](../design-and-media/external/blender-skills/.claude/skills/genre-survival/SKILL.md)
+- [`geometry-nodes`](../design-and-media/external/blender-skills/.claude/skills/geometry-nodes/SKILL.md)
+- [`godot-export`](../design-and-media/external/blender-skills/.claude/skills/godot-export/SKILL.md)
+- [`hair-groom`](../design-and-media/external/blender-skills/.claude/skills/hair-groom/SKILL.md)
+- [`hand-painted-style`](../design-and-media/external/blender-skills/.claude/skills/hand-painted-style/SKILL.md)
+- [`hard-surface`](../design-and-media/external/blender-skills/.claude/skills/hard-surface/SKILL.md)
+- [`hd-2d-style`](../design-and-media/external/blender-skills/.claude/skills/hd-2d-style/SKILL.md)
+- [`historical-worlds`](../design-and-media/external/blender-skills/.claude/skills/historical-worlds/SKILL.md)
+- [`horror-style`](../design-and-media/external/blender-skills/.claude/skills/horror-style/SKILL.md)
+- [`indie-horror-aesthetics`](../design-and-media/external/blender-skills/.claude/skills/indie-horror-aesthetics/SKILL.md)
+- [`isometric-style`](../design-and-media/external/blender-skills/.claude/skills/isometric-style/SKILL.md)
+- [`lighting`](../design-and-media/external/blender-skills/.claude/skills/lighting/SKILL.md)
+- [`liminal-space-style`](../design-and-media/external/blender-skills/.claude/skills/liminal-space-style/SKILL.md)
+- [`lod-pipeline`](../design-and-media/external/blender-skills/.claude/skills/lod-pipeline/SKILL.md)
+- [`lookdev`](../design-and-media/external/blender-skills/.claude/skills/lookdev/SKILL.md)
+- [`lowpoly-style`](../design-and-media/external/blender-skills/.claude/skills/lowpoly-style/SKILL.md)
+- [`manga-style`](../design-and-media/external/blender-skills/.claude/skills/manga-style/SKILL.md)
+- [`mascot-puppet-horror`](../design-and-media/external/blender-skills/.claude/skills/mascot-puppet-horror/SKILL.md)
+- [`materials`](../design-and-media/external/blender-skills/.claude/skills/materials/SKILL.md)
+- [`meshy-3d`](../design-and-media/external/blender-skills/.claude/skills/meshy-3d/SKILL.md)
+- [`minimalist-style`](../design-and-media/external/blender-skills/.claude/skills/minimalist-style/SKILL.md)
+- [`neon-retrofuturism`](../design-and-media/external/blender-skills/.claude/skills/neon-retrofuturism/SKILL.md)
+- [`noir-style`](../design-and-media/external/blender-skills/.claude/skills/noir-style/SKILL.md)
+- [`painterly-style`](../design-and-media/external/blender-skills/.claude/skills/painterly-style/SKILL.md)
+- [`physics-sim`](../design-and-media/external/blender-skills/.claude/skills/physics-sim/SKILL.md)
+- [`pixel-art-style`](../design-and-media/external/blender-skills/.claude/skills/pixel-art-style/SKILL.md)
+- [`procedural-modeling`](../design-and-media/external/blender-skills/.claude/skills/procedural-modeling/SKILL.md)
+- [`prop-artist`](../design-and-media/external/blender-skills/.claude/skills/prop-artist/SKILL.md)
+- [`psx-horror-style`](../design-and-media/external/blender-skills/.claude/skills/psx-horror-style/SKILL.md)
+- [`qa-review`](../design-and-media/external/blender-skills/.claude/skills/qa-review/SKILL.md)
+- [`realistic-style`](../design-and-media/external/blender-skills/.claude/skills/realistic-style/SKILL.md)
+- [`rendering`](../design-and-media/external/blender-skills/.claude/skills/rendering/SKILL.md)
+- [`retopology`](../design-and-media/external/blender-skills/.claude/skills/retopology/SKILL.md)
+- [`retro-16bit-style`](../design-and-media/external/blender-skills/.claude/skills/retro-16bit-style/SKILL.md)
+- [`retro-8bit-style`](../design-and-media/external/blender-skills/.claude/skills/retro-8bit-style/SKILL.md)
+- [`rigging`](../design-and-media/external/blender-skills/.claude/skills/rigging/SKILL.md)
+- [`scene-assembly`](../design-and-media/external/blender-skills/.claude/skills/scene-assembly/SKILL.md)
+- [`sci-fi-punk-worlds`](../design-and-media/external/blender-skills/.claude/skills/sci-fi-punk-worlds/SKILL.md)
+- [`sculpting`](../design-and-media/external/blender-skills/.claude/skills/sculpting/SKILL.md)
+- [`set-dressing`](../design-and-media/external/blender-skills/.claude/skills/set-dressing/SKILL.md)
+- [`stop-motion-craft-style`](../design-and-media/external/blender-skills/.claude/skills/stop-motion-craft-style/SKILL.md)
+- [`stylized-style`](../design-and-media/external/blender-skills/.claude/skills/stylized-style/SKILL.md)
+- [`texture-workflow`](../design-and-media/external/blender-skills/.claude/skills/texture-workflow/SKILL.md)
+- [`unity-export`](../design-and-media/external/blender-skills/.claude/skills/unity-export/SKILL.md)
+- [`unreal-export`](../design-and-media/external/blender-skills/.claude/skills/unreal-export/SKILL.md)
+- [`uv-workflow`](../design-and-media/external/blender-skills/.claude/skills/uv-workflow/SKILL.md)
+- [`vector-style`](../design-and-media/external/blender-skills/.claude/skills/vector-style/SKILL.md)
+- [`vegetation-artist`](../design-and-media/external/blender-skills/.claude/skills/vegetation-artist/SKILL.md)
+- [`vehicle-artist`](../design-and-media/external/blender-skills/.claude/skills/vehicle-artist/SKILL.md)
+- [`vfx-fx`](../design-and-media/external/blender-skills/.claude/skills/vfx-fx/SKILL.md)
+- [`visual-console-eras`](../design-and-media/external/blender-skills/.claude/skills/visual-console-eras/SKILL.md)
+- [`voxel-style`](../design-and-media/external/blender-skills/.claude/skills/voxel-style/SKILL.md)
+
+## Agent engineering integrations — December 2026
+
+### Harness² harness optimization
+
+- [harness2-agent-harness-optimization](../ai-agent-engineering/harness2-optimization/SKILL.md) — VEXNOVA-governed harness experiments with explicit cost, data-disclosure, isolation, validation, and human-adoption gates.
+- [Harness² Harness Optimizer](../ai-agent-engineering/external/harness2-skill/SKILL.md) — upstream MIT-licensed skill, scripts, references, Codex/OpenCode templates, and acceptance suite. Requires a separate Google Research Harness² checkout.
+
+### Browser automation
+
+- [agent-browser](../ai-agent-engineering/external/agent-browser/SKILL.md) — upstream Apache-2.0 discovery stub for Vercel's native browser automation CLI. The full guide is fetched from the installed CLI.
+- [agent-browser-governed-automation](../ai-agent-engineering/agent-browser-operator/SKILL.md) — VEXNOVA usage boundaries for authorized targets, session privacy, untrusted page content, and explicit approval before external side effects.
