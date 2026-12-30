@@ -2,7 +2,7 @@
 
 All skill packages are grouped by practical domain. Every skill retains its own folder and its supporting files.
 
-**449 skill packages and entries** are indexed: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 44 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, 95 upstream Blender Skills packages, and 1 VEXNOVA workspace routing skill.
+**453 skill packages and entries** are indexed: 121 original Claude-oriented packages, 17 EurekaClaw research skills, 44 VEXNOVA-authored skill packages, 25 first-batch external entries, 29 additional external entries, 13 Instagram Agent Skill entries, 51 curated external/reference entries, 53 Corey Haines Marketing Skills entries, 95 upstream Blender Skills packages, 1 upstream Harness² skill, 1 upstream agent-browser skill, and 1 VEXNOVA workspace routing skill plus 3 VEXNOVA-governed integration adapters.
 
 ## Claude skill archive
 
@@ -596,3 +596,15 @@ The VEXNOVA entry point is [`blender-production`](../design-and-media/blender-pr
 - [`vfx-fx`](../design-and-media/external/blender-skills/.claude/skills/vfx-fx/SKILL.md)
 - [`visual-console-eras`](../design-and-media/external/blender-skills/.claude/skills/visual-console-eras/SKILL.md)
 - [`voxel-style`](../design-and-media/external/blender-skills/.claude/skills/voxel-style/SKILL.md)
+
+## Agent engineering integrations — December 2026
+
+### Harness² harness optimization
+
+- [harness2-agent-harness-optimization](../ai-agent-engineering/harness2-optimization/SKILL.md) — VEXNOVA-governed harness experiments with explicit cost, data-disclosure, isolation, validation, and human-adoption gates.
+- [Harness² Harness Optimizer](../ai-agent-engineering/external/harness2-skill/SKILL.md) — upstream MIT-licensed skill, scripts, references, Codex/OpenCode templates, and acceptance suite. Requires a separate Google Research Harness² checkout.
+
+### Browser automation
+
+- [agent-browser](../ai-agent-engineering/external/agent-browser/SKILL.md) — upstream Apache-2.0 discovery stub for Vercel's native browser automation CLI. The full guide is fetched from the installed CLI.
+- [agent-browser-governed-automation](../ai-agent-engineering/agent-browser-operator/SKILL.md) — VEXNOVA usage boundaries for authorized targets, session privacy, untrusted page content, and explicit approval before external side effects.
