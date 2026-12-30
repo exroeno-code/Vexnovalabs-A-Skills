@@ -149,3 +149,26 @@ These additions are curated copies of instruction files, not complete mirrors of
 - **Not included:** upstream `.github/` issue templates/workflows (they would not be active at this nested path) and upstream Git history. The duplicate `.cursor/skills/` mirror is included because the upstream validator expects parity and Cursor uses that path.
 - **Security and operation:** BlenderMCP is a separate dependency. Its `execute_blender_code` tool runs arbitrary Python inside the live Blender process and is not a sandbox. Keep MCP local, inspect code, save work, protect credentials, and require approval for paid Meshy API use or destructive/external actions. The installer and site dependencies were not executed or installed.
 - **Status:** source and documentation import only. Blender, BlenderMCP, Node/Python dependencies, and the website were not installed, connected, executed, built, or deployed. No Blender scenes or MCP operations were tested. This was not a complete third-party dependency/runtime security audit.
+
+
+### Harness² Harness Optimizer — December 30, 2026
+
+- **Source:** https://github.com/kenhuangus/harness2-skill
+- **Reviewed revision:** 64c373cbd9c2c4520efee84a6340506f546aca32 on main (2026-10-20).
+- **License:** MIT; the upstream license is preserved at ai-agent-engineering/external/harness2-skill/LICENSE.
+- **Included:** upstream SKILL.md, README, skill descriptor, all five references, all five Python scripts, adapter template, both Codex/OpenCode base-harness template trees, and the full acceptance suite (29 useful source files).
+- **Runtime dependency:** requires a separate Google Research Harness² checkout, pinned by the upstream documentation to commit 1cfe254 (Apache-2.0). No Google Research Harness² source code is vendored.
+- **VEXNOVA adapter:** ai-agent-engineering/harness2-optimization/SKILL.md requires isolated experiments, validation before model calls, explicit data disclosure, provider-side spend controls, and user approval before adopting proposed changes.
+- **Safety and limitations:** upstream warns that executor network access is unrestricted and Codex execution uses a disabled sandbox. The wrapper's estimate is pre-run only and spend tally is post-run; neither enforces an in-flight cap. Use provider-side hard limits and network isolation. Candidate scripts/plugins/hooks must be read as text, not executed during review.
+- **Status:** source import only. No Harness² checkout, Python/Node dependencies, model calls, benchmark runs, or acceptance tests were executed. The skill cannot change base model weights.
+
+
+### agent-browser — December 30, 2026
+
+- **Source:** https://github.com/vercel-labs/agent-browser
+- **Reviewed revision:** e461e8e92fc8b90d1952259f52b0351045ee6594 on main (2026-12-26).
+- **License:** Apache-2.0; preserved at ai-agent-engineering/external/agent-browser/LICENSE.
+- **Included:** exact upstream discovery stub from skills/agent-browser/SKILL.md (preserved as SKILL.md), README, and license.
+- **VEXNOVA adapter:** ai-agent-engineering/agent-browser-operator/SKILL.md adds target-authorization, prompt-injection, session-privacy, anti-evasion, and human-approval controls.
+- **Runtime distinction:** upstream skill is not the full usage guide. With the CLI installed, agents must load agent-browser skills get core, and should load agent-browser skills get core --ref trust-boundaries for untrusted third-party content or sensitive sessions. The native Rust CLI, npm package, Chrome for Testing download, and MCP service are not included or installed.
+- **Status:** documentation/discovery import only. No browser binary, CLI, profile, session, or MCP server was installed or started; no websites were operated or tested.
