@@ -1,158 +1,88 @@
-# VEXNOVA LABS — AI Skills Archive
 
 <p align="center">
-  <strong>VEXNOVA LABS</strong><br />
-  <em>Building systems. Exploring intelligence. Empowering what's next.</em>
+  <img src="assets/banner.png" alt="Vexnova AI Skills — AI agent skills, automation workflows & developer resources" width="100%" />
+</p>
+
+<h1 align="center">Vexnova AI Skills Archive</h1>
+
+<p align="center">
+  <strong>Engineering intelligence for a world beyond limits.</strong><br />
+  A curated, categorized library of <strong>453 indexed <code>SKILL.md</code> packages</strong>, automation workflows, and developer resources built and maintained by Vexnova Labs.
 </p>
 
 <p align="center">
-  A structured, searchable library of reusable skills and workflows for AI agents, developers, researchers, traders, and builders.
-</p>
-
-<p align="center">
-  <a href="docs/SKILL_INDEX.md">Browse the Skill Index</a> ·
-  <a href="MANUS.md">Manus Instructions</a> ·
-  <a href="docs/AI-SKILLS-POLICY.md">Skills Policy</a>
+  <a href="https://vexnovalabs.vercel.app">Website</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="SECURITY.md">Security</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="licenses/">Licenses</a>
 </p>
 
 ---
 
-## About VEXNOVA LABS
+## Overview
 
-**VEXNOVA LABS** is a technology initiative focused on artificial intelligence, software engineering, intelligent automation, trading technology, and practical systems that help people build and work more effectively.
+`Vexnovalabs-A-Skills` is the canonical skills library for AI agents, developers, researchers, traders, and builders working across Vexnova Labs projects and beyond.
 
-This repository is part of that mission: bringing useful AI-agent skills into one organized archive so that capable tools and workflows are easier to discover, understand, adapt, and use.
+### Focus Areas
 
-Our approach is straightforward:
+- **Artificial Intelligence & Intelligent Systems** — agent engineering, security, orchestration, and research workflows.
+- **Trading, Markets & Financial Technology** — quantitative, stochastic, and finance-related skills.
+- **Software & Systems Engineering** — devops, hardware/electronics, design/media, analytics, and operations.
 
-- **Build useful systems.** Prioritize practical tools and workflows over hype.
-- **Make knowledge reusable.** Organize skills so they can be found and applied again.
-- **Work responsibly.** Review instructions, dependencies, permissions, and licensing before use.
-- **Keep improving.** Maintain the archive as tools and practices evolve.
+## Archive Breakdown (453 Indexed Entries)
 
-## Our focus areas
+| Source / Collection | Count | Notes |
+|---|---|---|
+| Claude-oriented skill packages | 121 | Agent & workflow skills |
+| Blender Skills Pack | 95 | MIT upstream |
+| Corey Haines Marketing Skills | 53 | MIT upstream |
+| New curated external/reference entries | 51 | Cross-domain references |
+| Vexnova-authored skill packages | 46 | Built in-house by Vexnova Labs |
+| Additional external entries (previous batch) | 29 | Curated additions |
+| Earlier external skill entries | 25 | Foundational archive |
+| EurekaClaw research skills | 17 | Research workflows |
+| Instagram Agent Skill entries | 13 | Social/content workflows |
+| Harness² Harness Optimizer | 1 | MIT upstream |
+| `agent-browser` discovery skill | 1 | Apache-2.0 upstream |
+| Vexnova workspace routing skill | 1 | Internal routing |
 
-### Artificial Intelligence & intelligent systems
+## Start Here
 
-VEXNOVA LABS explores practical AI: AI agents, model development, machine learning, automation, intelligent workflows, and software that helps people solve real problems. The goal is to move beyond experimentation and build useful, dependable systems.
+1. Browse the categorized directory that matches your domain.
+2. Read the target package's **`SKILL.md`** completely before applying it.
+3. Inspect any bundled scripts, dependencies, and upstream license notices in [`licenses/`](./licenses/).
+4. Validate commands and outputs in your own environment before production use.
 
-### Trading, markets & financial technology
-
-VEXNOVA LABS also explores trading and financial technology, including market research, technical and quantitative analysis, trading strategies, risk management, and automation tools. The focus is on research, disciplined decision-making, and building technology that supports analysis—not promises of guaranteed returns.
-
-### Software & systems engineering
-
-We build and study software, developer tools, web platforms, infrastructure, and connected systems that turn ideas into working products.
-
-## Founded by Enosh Yeswa
-
-**Enosh Yeswa** is the founder of VEXNOVA LABS, building at the intersection of AI, trading technology, software, and innovation.
-
-This archive reflects a builder's mindset: learn continuously, organize what works, and turn knowledge into useful systems.
-
-## Archive at a glance
-
-| Collection | Packages |
-|---|---:|
-| Claude-oriented skill packages | **121** |
-| EurekaClaw research skills | **17** |
-| VEXNOVA-authored skill packages | **46** |
-| Earlier external skill entries | **25** |
-| Additional external skill entries (previous batch) | **29** |
-| Instagram Agent Skill entries | **13** |
-| New curated external/reference entries | **51** |
-| Corey Haines Marketing Skills (MIT) | **53** |
-| Blender Skills Pack (MIT upstream) | **95** |
-| Harness² Harness Optimizer (MIT upstream) | **1** |
-| agent-browser discovery skill (Apache-2.0 upstream) | **1** |
-| VEXNOVA workspace routing skill | **1** |
-| **Total skill packages and entries** | **453** |
-
-The archive is organized by category, with each skill kept in its own folder. The VEXNOVA-authored collection adds 46 portable workflows and governed integration adapters. A further 25 upstream entries from UI UX Pro Max, Cangjie, 100x Engineer, Linkly AI, and Task Observer, plus 29 entries from VibeSkills, KiCad Happy, docmd, and agent-rules-books, are recorded with their provenance and license details. The archive also includes 13 Instagram Agent Skill entries and 53 MIT-licensed marketing skill entrypoints from Corey Haines's Marketing Skills project. The latest curated batch includes 48 selected entries from Claude-Skills and four projects discovered through GitHub's AI Skills topic, plus VEXNOVA-authored reference guides for Obscura browser automation (with a pinned 24-document upstream manual), authorized web application security assessment, and the Decepticon agent integration. The upstream Marketing Skills reference files and other supporting resources are not mirrored; its skill entrypoints may need adaptation or the complete upstream installation. Complete upstream runtimes and supporting files are not mirrored. See [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md) before activation.
-
-**Current repository check:** `453` indexed `SKILL.md` packages and entries are recorded after the Blender Skills, Harness², and agent-browser integrations. The Blender Skills import includes 95 upstream packages plus its VEXNOVA router; Harness² and agent-browser each include one upstream skill plus one VEXNOVA-governed adapter. The Blender Cursor skill tree is a mirrored compatibility copy and is not counted as a second set of logical packages. Re-run the repository validator after future archive changes.
-
-## Start here
-
-1. **Browse the [categorized skill index](docs/SKILL_INDEX.md)** to find a relevant skill.
-2. **For Blender/3D work**, start with [blender-production](design-and-media/blender-production/SKILL.md) and review the [upstream package notes](design-and-media/external/blender-skills/SOURCE.md).
-3. **For agent harness experiments**, start with [harness2-agent-harness-optimization](ai-agent-engineering/harness2-optimization/SKILL.md); paid model runs require explicit budget and data-flow approval.
-4. **For browser automation**, read [agent-browser-governed-automation](ai-agent-engineering/agent-browser-operator/SKILL.md) and confirm that its CLI and browser runtime are actually installed.
-5. **Read the skill's SKILL.md completely** before applying it.
-6. **Inspect supporting resources** such as references, scripts, examples, and evaluation files.
-7. **Check licensing and dependencies** before adapting or redistributing a package.
-8. **Validate the result** in your own environment.
-
-## Using the skills with AI agents
-
-The repository includes instruction files and guidance for AI-assisted workflows. For Manus, start with [MANUS.md](MANUS.md). The shared policy and adoption notes are available here:
-
-- [AI Skills Policy](docs/AI-SKILLS-POLICY.md) · [Universal Agent Rule](docs/UNIVERSAL-AGENT-RULE.md)
-- [External Skill Imports](docs/EXTERNAL-SKILL-IMPORTS.md)
-- [AI Adoption Guide](docs/AI-ADOPTION.md)
-- [Complete Skill Index](docs/SKILL_INDEX.md) · [Routing Evaluation](docs/ROUTING-EVALUATION.md)
-
-For Manus to follow this repository's guidance consistently, connect the repository to its workspace and add the contents or link of MANUS.md to its persistent project/agent instructions.
-
-**Important:** keeping instructions in a GitHub repository does not automatically configure an AI platform. The platform must have repository access and be instructed to consult the relevant files. If an agent cannot access the repository, it must say so rather than claim it reviewed the skills.
-
-## Repository structure
+## Key Directories
 
 ```text
-.
-├── MANUS.md
-├── AGENTS.md
-├── CLAUDE.md / CHATGPT.md / GEMINI.md
-├── .github/
-├── .cursor/
-├── docs/
-├── licenses/
-├── ai-agents-and-automation/
-├── ai-agent-engineering/
-├── ai-security/
-├── ai-and-computing/
-├── business-and-operations/
-├── data-and-analytics/
-├── data-and-knowledge/
-├── design-and-media/
-├── finance-and-trading/
-├── devops-and-infrastructure/
-├── marketing-and-growth/
-├── research-and-learning/
-├── research-and-documents/
-├── software-engineering/
-├── product-and-operations/
-├── mathematical-foundations/
-├── proof-methods/
-├── research-and-writing/
-├── bandit-theory/
-└── stochastic-processes/
+ai-agent-engineering/       ai-agents-and-automation/    ai-and-computing/
+ai-security/                bandit-theory/               business-and-operations/
+data-and-analytics/         data-and-knowledge/          design-and-media/
+devops-and-infrastructure/  finance-and-trading/         hardware-and-electronics/
+marketing-and-growth/       mathematical-foundations/    product-and-operations/
+proof-methods/              research-and-documents/      research-and-learning/
+research-and-writing/       software-engineering/        stochastic-processes/
+examples/multi-agent-workflows/   templates/agent-configs/   installers/windows/
+tools/                      docs/                        licenses/
 ```
 
-Each skill has a dedicated folder within its category. Supporting references, scripts, evaluation files, assets, and notices are kept alongside the relevant skill where available.
+## Licensing
 
-## Responsible use
+This repository does not apply a single top-level license across all third-party entries. Individual upstream packages (such as MIT and Apache-2.0 skills) retain their own licenses documented in [`licenses/`](./licenses/). Always verify the specific package license before redistribution.
 
-This repository is an organized source archive, not a universal skill installer. Skills may use platform-specific conventions, require dependencies, or need adaptation. They are not all runtime-tested or guaranteed to be safe.
+## Agent Entry Points
 
-Before using a skill:
+Platform-specific instruction adapters are included for consistent agent behavior:
 
-- Review its instructions and source files.
-- Inspect commands and scripts before executing them.
-- Do not expose credentials, tokens, or private data.
-- Follow applicable laws, platform rules, and organizational policies.
-- Respect each package's license, attribution, and redistribution terms.
-- Treat trading and investment research as uncertain; manage risk and never assume returns are guaranteed.
-- Ask for approval before destructive actions or external side effects.
+`AGENTS.md` · `CLAUDE.md` · `CHATGPT.md` · `GEMINI.md` · `MANUS.md` · `LOVABLE.md` · `REPLIT.md` · `V0.md`
 
-## Contributing and maintenance
-
-Improvements that make the archive clearer, safer, more accurate, and easier to navigate are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for repository contribution guidance.
+Every AI assistant, coding agent, subagent, or automation working in this repository must read [`AGENTS.md`](./AGENTS.md) before substantive work.
 
 ---
 
 <p align="center">
-  <strong>VEXNOVA LABS</strong><br />
-  Founded by <strong>Enosh Yeswa</strong><br />
-  <em>Empowering builders through technology.</em>
+  <strong>Vexnova Labs</strong> · <a href="https://vexnovalabs.vercel.app">vexnovalabs.vercel.app</a><br />
+  <em>Engineering intelligence for a world beyond limits.</em>
 </p>
