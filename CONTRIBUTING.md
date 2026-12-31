@@ -36,4 +36,4 @@ Use focused pull requests with a clear summary of:
 
 ## Important
 
-A successful archive import is not proof that a skill is safe, compatible, or production-ready. State clearly what has and has not been tested. See [SECURITY.md](SECURITY.md) and [docs/SKILL_USAGE.md](docs/SKILL_USAGE.md).
+A successful archive import is not proof that a skill is safe, compatible, or production-ready. State clearly what has and has not been tested. See [SECURITY.md](SECURITY.md) and the [skills index](docs/SKILL_INDEX.md).
