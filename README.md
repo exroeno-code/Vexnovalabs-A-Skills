@@ -46,6 +46,7 @@
 | Harness² Harness Optimizer | 1 | MIT upstream |
 | `agent-browser` discovery skill | 1 | Apache-2.0 upstream |
 | Vexnova workspace routing skill | 1 | Internal routing |
+| **Total skill packages and entries** | **453** | All indexed `SKILL.md` packages |
 
 ## Start Here
 
